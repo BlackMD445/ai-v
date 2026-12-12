@@ -1,0 +1,9 @@
+# The clock film's sound cues, on the user's 66.85 s take (times from audio_report sentence timing)
+0.00   horror/clock_hum_electric  -22
+3.10   horror/knock_wall_x3       -6
+11.3   horror/drone_low           -16
+18.74  transitions/reverse_wash   -10
+22.70  impacts/boom_sub           -6
+34.4   horror/knock_wall_x3       -6
+36.3   footsteps/steps_wood_creep -10
+46.0   horror/door_creak_slow     -8
